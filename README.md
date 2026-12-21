@@ -86,3 +86,7 @@ v4l2-ctl -d /dev/video0 --list-formats-ext
 ## Related
 
 - [multi-camera-shm](https://github.com/smihc0671/multi-camera-shm): a writer/reader pipeline that moves the same four camera streams through a System V shared-memory ring buffer.
+
+## License
+
+Released under the [MIT License](LICENSE).
